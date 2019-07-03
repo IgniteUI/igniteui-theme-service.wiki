@@ -4,4 +4,4 @@ Welcome to the Ignite UI Theme Service wiki!
 
 * [API]()
 
-### [Specification](/IgniteUI/igniteui-angular/wiki/General-Naming-and-Coding--Guidelines-for-Ignite-UI-for-Angular)
+### [Specification](/IgniteUI/igniteui-theme-service/wiki/Specification)
