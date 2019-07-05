@@ -26,7 +26,19 @@ The Theming Service is used to **create, edit, manage and consume** themes in yo
 ## <a name='user-stories'>3. User Stories</a>
 
 As an end user:
-- I want to 
+- I want to be able to set the overarching theme style
+- I want to be able to set the palette colors: primary, secondary, surface, error, warn, success, info
+- I want to be able to set the typography: font family, font size, font width, character spacing, line height
+- I want to be able to set the rounding as a means to control the shape of components and elements they use
+- I want to be able to set how the 24 preset elevations are used by the different components
+- I want to be able to choose whether to create a theme for modern browsers or with legacy support for IE
+- I want to be able to exclude certain components from the theme that I won't be using in my layout in order to have optimal size of the theme
+- I want to be able to download a theme in CSS format
+- I want to be able to download a theme in SASS format
+- I want to be able to consume a description of the theme e.g. for my Sketch/XD plugin
+- I want to be able to access all the themes I have created in the cloud
+- I want to be able to duplicate a theme in my cloud space
+- I want to be able to modify a theme in my cloud space
 
 ## <a name='Functionality'>4. Functionality</a>
 
