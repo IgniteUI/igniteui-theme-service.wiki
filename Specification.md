@@ -37,8 +37,10 @@ As an end user:
 - I want to be able to download a theme in SASS format
 - I want to be able to consume a description of the theme e.g. for my Sketch/XD plugin
 - I want to be able to access all the themes I have created in the cloud
-- I want to be able to duplicate a theme in my cloud space
-- I want to be able to modify a theme in my cloud space
+- I want to be able to copy/duplicate a theme in my cloud space
+- I want to be able to edit/modify a theme in my cloud space
+- I want to be able to share themes with fellow developers/designers
+- I want to configure themes and hand them off to developers to use in the app
 
 ## <a name='Functionality'>4. Functionality</a>
 
