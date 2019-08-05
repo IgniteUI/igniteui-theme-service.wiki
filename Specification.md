@@ -44,6 +44,9 @@ As an end user:
 
 ## <a name='Functionality'>4. Functionality</a>
 
+[Prototype for a Widget using the Theming Service](https://cloud.indigo.design/share/run/qnyykpry8c4e)
+[Prototype for an App for the Theming Service](https://cloud.indigo.design/share/run/1rbth3a35r46)
+
 ### Acceptance criteria 
 
 ## <a name='test-scenarios'>5. Test Scenarios</a>
