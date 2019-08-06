@@ -14,6 +14,7 @@
 | Version   | User            | Date              | Notes                   |
 | --------: | --------------- | ----------------- | ----------------------- |
 | 0.1       | Stefan Ivanov  | July 8, 2019      | Initial draft           |
+| 0.2       | Deyan Kamburov | August 6, 2019      | Parameters for Widget API service |
 
 
 - [ ] Simeon Simeonoff | Date:
@@ -45,6 +46,15 @@ As an end user:
 ## <a name='Functionality'>4. Functionality</a>
 
 [Prototype for a Widget using the Theming Service](https://cloud.indigo.design/share/run/qnyykpry8c4e)
+
+### Parameters for the widget API service:
+| parameter   | type   | description |
+| --------:   | ----   | ----------- |
+| isDarkTheme | bool   | whether the preset theme will be light or dark |
+| colors      | Colors | there are seven colors which can be specified in order to build a custom palette for your custom theme - Primary, Secondary, Surface, Error, Success, Warn, Info |
+| typeface    | string | the name of the font |
+| roundness   | float  | global roundness factor for all of the components, the values it takes are from 0 to 1 |
+| elevation   | int    | global elevation factor for all of the components, the values are integer - from 0 to 24 |
 
 [Prototype for an App for the Theming Service](https://cloud.indigo.design/share/run/1rbth3a35r46)
 
