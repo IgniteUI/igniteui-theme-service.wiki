@@ -45,7 +45,7 @@ As an end user:
 
 ## <a name='Functionality'>4. Functionality</a>
 
-[Prototype for a Widget using the Theming Service](https://cloud.indigo.design/share/run/qnyykpry8c4e)
+[Prototype for a Widget using the Theming Service](https://cloud.indigo.design/share/run/1rbth3a35r46)
 
 ### Parameters for the widget API service:
 | parameter   | type   | description |
@@ -56,7 +56,7 @@ As an end user:
 | roundness   | float  | global roundness factor for all of the components, the values it takes are from 0 to 1 |
 | elevation   | int    | global elevation factor for all of the components, the values are integer - from 0 to 24 |
 
-[Prototype for an App for the Theming Service](https://cloud.indigo.design/share/run/1rbth3a35r46)
+[Prototype for an App for the Theming Service](https://cloud.indigo.design/share/run/qnyykpry8c4e)
 
 ### Acceptance criteria 
 
